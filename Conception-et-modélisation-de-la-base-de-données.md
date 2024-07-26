@@ -10,10 +10,8 @@
 # Model Physique des Données (MPD)
 
 ---
-# Implementation de la base de donnée.
+# Implémentation de la base de donnée.
 
----
 ## Script DDL de la mise en place de la base de donnée:
 
----
-## Scrpit DML d'initialisation des données
+## Script DML d'initialisation des données
