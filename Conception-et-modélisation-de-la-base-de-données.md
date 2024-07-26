@@ -2,7 +2,8 @@
 
 ---
 # Model Conceptuel de Données (MCD)
-
+TODO verbes
+![Capture d’écran 2024-07-26 105221](https://github.com/user-attachments/assets/3b1593cc-5635-4273-907e-70832ca8330c)
 ---
 # Model Logique des Données Relationnel (MLD-R)
 ![Capture d’écran 2024-07-26 095651](https://github.com/user-attachments/assets/cef17d93-8c1f-43cf-82f1-d0e20ec22263)
