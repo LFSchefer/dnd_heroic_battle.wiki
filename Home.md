@@ -6,6 +6,6 @@ Le projet Dnd Heroic Battle est une application qui a pour but de simplifier la 
 
 ### Liens vers les repositories:
 
-- repository de l'UI
+- [repository de l'UI](https://github.com/LFSchefer/dnd_heroic_battle_ui)
 - [repository de l'API](https://github.com/LFSchefer/dnd_heroic_battle_api)
 - [repository de la DB](https://github.com/LFSchefer/dnd_heroic_battle_data)
